@@ -1,0 +1,8 @@
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Netlify local files and upload zips
+.netlify/
+*.zip
