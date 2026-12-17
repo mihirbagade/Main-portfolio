@@ -2,6 +2,8 @@
 
 Personal portfolio of Mihir Rajesh Bagade, a full stack software engineer working with Python (FastAPI, Django REST Framework), React.js and Angular.
 
+Live site: https://mihirbagade-info.netlify.app/
+
 ## Run it locally
 
 It is a static site with no build step. Open `index.html` in a browser.
